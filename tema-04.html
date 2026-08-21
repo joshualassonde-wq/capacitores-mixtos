@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tema 4 - Tipos de Capacitores</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    
+    <!-- Librería de Partículas -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+
+    <!-- ===== FONDO DE PARTÍCULAS (Color Verde para Tema 4) ===== -->
+    <div id="particles-js"></div>
+
+    <!-- ===== OVERLAY DE GRADIENTE ===== -->
+    <div class="bg-overlay"></div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="../index.html">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">Capacitores Mixtos</span>
+                </a>
+            </div>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../index.html#temas">Temas</a></li>
+                    <li><a href="../index.html#about">Acerca de</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== CONTENIDO DEL TEMA 4 (Short + Info Detallada) ===== -->
+    <section class="hero" style="min-height: 100vh; display: flex; align-items: center; padding-top: 80px;">
+        <div class="container">
+            
+            <!-- Tarjeta principal -->
+            <div class="glass-card" style="max-width: 1100px; margin: 0 auto; padding: 48px;">
+
+                <!-- Etiqueta del tema -->
+                <span class="hero-tag" style="background: rgba(46, 204, 113, 0.15); border-color: rgba(46, 204, 113, 0.3); color: #2ECC71;">
+                    Tema 04
+                </span>
+                
+                <!-- Título -->
+                <h1 class="hero-title" style="font-size: 3.2rem; margin-bottom: 16px; line-height: 1.2;">
+                    Tipos de <span style="background: linear-gradient(135deg, #2ECC71, #27AE60); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Capacitores</span>
+                </h1>
+                
+                <!-- Introducción -->
+                <div style="margin: 24px 0 24px 0;">
+                    <p style="font-size: 1.2rem; color: var(--color-text-muted); line-height: 1.8; max-width: 800px; margin: 0 auto;">
+                        No todos los capacitores son iguales. Existen <strong style="color: #EEF2FF;">distintos tipos</strong> según el material del dieléctrico, la construcción y el rango de capacitancia. 
+                        A continuación, un breve resumen visual sobre los factores que los afectan.
+                    </p>
+                </div>
+
+                <!-- ========================================== -->
+                <!-- VIDEO SHORT DE YOUTUBE (Insertado aquí)     -->
+                <!-- ========================================== -->
+                <div style="margin: 0 auto 32px auto; max-width: 500px; border-radius: 16px; overflow: hidden; border: 1px solid rgba(46, 204, 113, 0.2); box-shadow: 0 8px 30px rgba(0,0,0,0.5);">
+                    <iframe width="100%" height="600" src="https://www.youtube.com/embed/QWb95p35OKU?si=zx4v5OjJqga1BSRF" 
+                            title="Factores de la capacitancia" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                    </iframe>
+                </div>
+                <!-- ========================================== -->
+
+                <!-- INFORMACIÓN DE APOYO (MUY DETALLADA) -->
+                <div style="margin: 24px 0 32px 0;">
+                    <h3 style="font-size: 1.6rem; font-weight: 700; color: #EEF2FF; margin-bottom: 16px; text-align: center;">
+                        📚 Clasificación y Características
+                    </h3>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
+                        
+                        <!-- Tipo 1 -->
+                        <div style="background: rgba(255, 255, 255, 0.04); padding: 20px; border-radius: 12px; border: 1px solid rgba(46, 204, 113, 0.15);">
+                            <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                                <span style="font-size: 2rem;">🏺</span>
+                                <h4 style="font-size: 1.1rem; font-weight: 700; color: #EEF2FF;">Capacitores Cerámicos</h4>
+                            </div>
+                            <p style="font-size: 0.95rem; color: var(--color-text-muted); line-height: 1.6;">
+                                <strong style="color: #2ECC71;">Dieléctrico:</strong> Cerámica.<br>
+                                <strong style="color: #2ECC71;">Características:</strong> Son los más comunes en electrónica. No tienen polaridad (se pueden conectar en cualquier dirección), son pequeños y económicos.<br>
+                                <strong style="color: #2ECC71;">Usos:</strong> Teléfonos móviles, computadoras, placas madre y electrónica de consumo en general.
+                            </p>
+                        </div>
+
+                        <!-- Tipo 2 -->
+                        <div style="background: rgba(255, 255, 255, 0.04); padding: 20px; border-radius: 12px; border: 1px solid rgba(46, 204, 113, 0.15);">
+                            <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                                <span style="font-size: 2rem;">🔋</span>
+                                <h4 style="font-size: 1.1rem; font-weight: 700; color: #EEF2FF;">Capacitores Electrolíticos</h4>
+                            </div>
+                            <p style="font-size: 0.95rem; color: var(--color-text-muted); line-height: 1.6;">
+                                <strong style="color: #2ECC71;">Dieléctrico:</strong> Electrolito (solución química).<br>
+                                <strong style="color: #2ECC71;">Características:</strong> Ofrecen una alta capacitancia en un tamaño relativamente pequeño. Tienen polaridad (+ y -), si se conectan al revés explotan.<br>
+                                <strong style="color: #2ECC71;">Usos:</strong> Fuentes de alimentación, circuitos de audio (bajos y filtros).
+                            </p>
+                        </div>
+
+                        <!-- Tipo 3 -->
+                        <div style="background: rgba(255, 255, 255, 0.04); padding: 20px; border-radius: 12px; border: 1px solid rgba(46, 204, 113, 0.15);">
+                            <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                                <span style="font-size: 2rem;">💎</span>
+                                <h4 style="font-size: 1.1rem; font-weight: 700; color: #EEF2FF;">Capacitores de Tantalio</h4>
+                            </div>
+                            <p style="font-size: 0.95rem; color: var(--color-text-muted); line-height: 1.6;">
+                                <strong style="color: #2ECC71;">Dieléctrico:</strong> Óxido de tantalio.<br>
+                                <strong style="color: #2ECC71;">Características:</strong> Son extremadamente compactos, estables en temperatura y muy confiables. También tienen polaridad.<br>
+                                <strong style="color: #2ECC71;">Usos:</strong> Equipos aeroespaciales, dispositivos médicos y aplicaciones militares donde la falla no es una opción.
+                            </p>
+                        </div>
+
+                        <!-- Tipo 4 -->
+                        <div style="background: rgba(255, 255, 255, 0.04); padding: 20px; border-radius: 12px; border: 1px solid rgba(46, 204, 113, 0.15);">
+                            <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                                <span style="font-size: 2rem;">🧵</span>
+                                <h4 style="font-size: 1.1rem; font-weight: 700; color: #EEF2FF;">Capacitores de Poliéster</h4>
+                            </div>
+                            <p style="font-size: 0.95rem; color: var(--color-text-muted); line-height: 1.6;">
+                                <strong style="color: #2ECC71;">Dieléctrico:</strong> Película de poliéster.<br>
+                                <strong style="color: #2ECC71;">Características:</strong> Son reconocidos por su alta precisión, baja pérdida y excelente estabilidad a lo largo del tiempo.<br>
+                                <strong style="color: #2ECC71;">Usos:</strong> Circuitos de audio de alta fidelidad (Hi-Fi), instrumentos musicales y equipos de medición.
+                            </p>
+                        </div>
+
+                        <!-- Tipo 5 -->
+                        <div style="background: rgba(255, 255, 255, 0.04); padding: 20px; border-radius: 12px; border: 1px solid rgba(46, 204, 113, 0.15);">
+                            <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                                <span style="font-size: 2rem;">🚀</span>
+                                <h4 style="font-size: 1.1rem; font-weight: 700; color: #EEF2FF;">Supercapacitores</h4>
+                            </div>
+                            <p style="font-size: 0.95rem; color: var(--color-text-muted); line-height: 1.6;">
+                                <strong style="color: #2ECC71;">Dieléctrico:</strong> Doble capa eléctrica (carbón activado).<br>
+                                <strong style="color: #2ECC71;">Características:</strong> Su capacidad se mide en Faradios (F), no en microfaradios. Pueden cargar y descargar energía en segundos.<br>
+                                <strong style="color: #2ECC71;">Usos:</strong> Autos eléctricos (frenado regenerativo), paneles solares y respaldo de energía en sistemas críticos.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Botones de navegación -->
+                <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 24px;">
+                    <a href="../index.html" class="btn btn-outline" style="display: inline-flex; align-items: center; gap: 8px;">
+                        ⬅ Volver al Inicio
+                    </a>
+                    <a href="tema-05.html" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
+                        Siguiente Tema ➡
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONFIGURACIÓN DE PARTÍCULAS (Tema 4 - Verde) ===== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof particlesJS !== 'undefined') {
+                particlesJS("particles-js", {
+                    "particles": {
+                        "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+                        "color": { "value": "#2ECC71" },
+                        "shape": { "type": "circle" },
+                        "opacity": { "value": 0.5, "random": false },
+                        "size": { "value": 3, "random": true },
+                        "line_linked": {
+                            "enable": true,
+                            "distance": 150,
+                            "color": "#2ECC71",
+                            "opacity": 0.4,
+                            "width": 1
+                        },
+                        "move": {
+                            "enable": true,
+                            "speed": 2,
+                            "direction": "none",
+                            "random": false,
+                            "straight": false,
+                            "out_mode": "out",
+                            "bounce": false
+                        }
+                    },
+                    "interactivity": {
+                        "detect_on": "canvas",
+                        "events": {
+                            "onhover": { "enable": true, "mode": "grab" },
+                            "onclick": { "enable": true, "mode": "push" }
+                        },
+                        "modes": {
+                            "grab": { "distance": 140, "line_linked": { "opacity": 1 } },
+                            "push": { "particles_nb": 4 }
+                        }
+                    },
+                    "retina_detect": true
+                });
+            } else {
+                console.warn("La librería particles.js no se cargó correctamente.");
+            }
+        });
+    </script>
+
+    <!-- ===== JS Principal ===== -->
+    <script src="../js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tema 7 - Importancia en Física</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    
+    <!-- Librería de Partículas -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+
+    <!-- ===== FONDO DE PARTÍCULAS (Color Morado claro para Tema 7) ===== -->
+    <div id="particles-js"></div>
+
+    <!-- ===== OVERLAY DE GRADIENTE ===== -->
+    <div class="bg-overlay"></div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="../index.html">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">Capacitores Mixtos</span>
+                </a>
+            </div>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../index.html#temas">Temas</a></li>
+                    <li><a href="../index.html#about">Acerca de</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== CONTENIDO DEL TEMA 7 ===== -->
+    <section class="hero" style="min-height: 100vh; display: flex; align-items: center; padding-top: 80px;">
+        <div class="container">
+            
+            <!-- Tarjeta principal -->
+            <div class="glass-card" style="max-width: 1100px; margin: 0 auto; padding: 48px;">
+
+                <!-- Etiqueta del tema -->
+                <span class="hero-tag" style="background: rgba(155, 89, 182, 0.15); border-color: rgba(155, 89, 182, 0.3); color: #9B59B6;">
+                    Tema 07
+                </span>
+                
+                <!-- Título -->
+                <h1 class="hero-title" style="font-size: 3.2rem; margin-bottom: 16px; line-height: 1.2;">
+                    Importancia en <span style="background: linear-gradient(135deg, #9B59B6, #8E44AD); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Física</span>
+                </h1>
+                
+                <!-- Introducción -->
+                <div style="margin: 24px 0 24px 0;">
+                    <p style="font-size: 1.2rem; color: var(--color-text-muted); line-height: 1.8; max-width: 800px; margin: 0 auto;">
+                        Los capacitores no solo son componentes electrónicos; son elementos fundamentales en el estudio de la <strong style="color: #EEF2FF;">física de los campos eléctricos</strong> y el <strong style="color: #EEF2FF;">almacenamiento de energía</strong>. Su comportamiento en circuitos DC y AC es clave para entender la electrónica moderna.
+                    </p>
+                </div>
+
+                <!-- 4 Tarjetas de conceptos clave -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 32px;">
+                    
+                    <!-- Tarjeta 1 -->
+                    <div style="background: rgba(255, 255, 255, 0.04); padding: 20px; border-radius: 12px; border: 1px solid rgba(155, 89, 182, 0.15); text-align: center;">
+                        <div style="font-size: 2.8rem; margin-bottom: 4px;">⚡</div>
+                        <h4 style="font-size: 1.1rem; font-weight: 700; color: #EEF2FF; margin-bottom: 6px;">Almacenamiento de Energía</h4>
+                        <p style="font-size: 0.95rem; color: var(--color-text-muted); line-height: 1.6;">
+                            Los capacitores almacenan energía en forma de <strong style="color: #9B59B6;">campo eléctrico</strong>. Esta energía puede liberarse rápidamente, lo que es esencial en aplicaciones como el <strong style="color: #EEF2FF;">flash de una cámara</strong> o el arranque de motores.
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta 2 -->
+                    <div style="background: rgba(255, 255, 255, 0.04); padding: 20px; border-radius: 12px; border: 1px solid rgba(155, 89, 182, 0.15); text-align: center;">
+                        <div style="font-size: 2.8rem; margin-bottom: 4px;">🔋</div>
+                        <h4 style="font-size: 1.1rem; font-weight: 700; color: #EEF2FF; margin-bottom: 6px;">Comportamiento en DC</h4>
+                        <p style="font-size: 0.95rem; color: var(--color-text-muted); line-height: 1.6;">
+                            En corriente continua (DC), un capacitor se <strong style="color: #9B59B6;">carga hasta el voltaje de la fuente</strong> y luego actúa como un <strong style="color: #EEF2FF;">circuito abierto</strong> (bloquea el paso de corriente continua).
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta 3 -->
+                    <div style="background: rgba(255, 255, 255, 0.04); padding: 20px; border-radius: 12px; border: 1px solid rgba(155, 89, 182, 0.15); text-align: center;">
+                        <div style="font-size: 2.8rem; margin-bottom: 4px;">🌊</div>
+                        <h4 style="font-size: 1.1rem; font-weight: 700; color: #EEF2FF; margin-bottom: 6px;">Comportamiento en AC</h4>
+                        <p style="font-size: 0.95rem; color: var(--color-text-muted); line-height: 1.6;">
+                            En corriente alterna (AC), el capacitor se <strong style="color: #9B59B6;">carga y descarga constantemente</strong>, permitiendo el paso de corriente alterna. Su resistencia al paso de AC se llama <strong style="color: #EEF2FF;">reactancia capacitiva (Xc)</strong>.
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta 4 -->
+                    <div style="background: rgba(255, 255, 255, 0.04); padding: 20px; border-radius: 12px; border: 1px solid rgba(155, 89, 182, 0.15); text-align: center;">
+                        <div style="font-size: 2.8rem; margin-bottom: 4px;">⏱️</div>
+                        <h4 style="font-size: 1.1rem; font-weight: 700; color: #EEF2FF; margin-bottom: 6px;">Constante de Tiempo (RC)</h4>
+                        <p style="font-size: 0.95rem; color: var(--color-text-muted); line-height: 1.6;">
+                            En circuitos RC, el tiempo que tarda el capacitor en cargarse al 63% depende de la resistencia (R) y la capacitancia (C). La fórmula es <strong style="color: #9B59B6;">τ = R · C</strong>. Es fundamental en <strong style="color: #EEF2FF;">temporizadores y filtros</strong>.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Botones de navegación -->
+                <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 24px;">
+                    <a href="../index.html" class="btn btn-outline" style="display: inline-flex; align-items: center; gap: 8px;">
+                        ⬅ Volver al Inicio
+                    </a>
+                    <a href="tema-08.html" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
+                        Siguiente Tema ➡
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONFIGURACIÓN DE PARTÍCULAS (Tema 7 - Morado claro) ===== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof particlesJS !== 'undefined') {
+                particlesJS("particles-js", {
+                    "particles": {
+                        "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+                        "color": { "value": "#9B59B6" },
+                        "shape": { "type": "circle" },
+                        "opacity": { "value": 0.5, "random": false },
+                        "size": { "value": 3, "random": true },
+                        "line_linked": {
+                            "enable": true,
+                            "distance": 150,
+                            "color": "#9B59B6",
+                            "opacity": 0.4,
+                            "width": 1
+                        },
+                        "move": {
+                            "enable": true,
+                            "speed": 2,
+                            "direction": "none",
+                            "random": false,
+                            "straight": false,
+                            "out_mode": "out",
+                            "bounce": false
+                        }
+                    },
+                    "interactivity": {
+                        "detect_on": "canvas",
+                        "events": {
+                            "onhover": { "enable": true, "mode": "grab" },
+                            "onclick": { "enable": true, "mode": "push" }
+                        },
+                        "modes": {
+                            "grab": { "distance": 140, "line_linked": { "opacity": 1 } },
+                            "push": { "particles_nb": 4 }
+                        }
+                    },
+                    "retina_detect": true
+                });
+            } else {
+                console.warn("La librería particles.js no se cargó correctamente.");
+            }
+        });
+    </script>
+
+    <!-- ===== JS Principal ===== -->
+    <script src="../js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tema 3 - Factores que afectan la capacitancia</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    
+    <!-- Librería de Partículas -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+
+    <!-- ===== FONDO DE PARTÍCULAS (Color Amarillo para Tema 3) ===== -->
+    <div id="particles-js"></div>
+
+    <!-- ===== OVERLAY DE GRADIENTE ===== -->
+    <div class="bg-overlay"></div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="../index.html">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">Capacitores Mixtos</span>
+                </a>
+            </div>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../index.html#temas">Temas</a></li>
+                    <li><a href="../index.html#about">Acerca de</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== CONTENIDO DEL TEMA 3 (ENRIQUECIDO CON EJEMPLOS) ===== -->
+    <section class="hero" style="min-height: 100vh; display: flex; align-items: center; padding-top: 80px;">
+        <div class="container">
+            
+            <!-- Tarjeta principal -->
+            <div class="glass-card" style="max-width: 1100px; margin: 0 auto; padding: 48px;">
+
+                <!-- Etiqueta del tema -->
+                <span class="hero-tag" style="background: rgba(241, 196, 15, 0.15); border-color: rgba(241, 196, 15, 0.3); color: #F1C40F;">
+                    Tema 03
+                </span>
+                
+                <!-- Título -->
+                <h1 class="hero-title" style="font-size: 3rem; margin-bottom: 16px; line-height: 1.2;">
+                    Factores que afectan <br>la <span style="background: linear-gradient(135deg, #F1C40F, #F39C12); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Capacitancia</span>
+                </h1>
+                
+                <!-- Introducción -->
+                <div style="margin: 24px 0 32px 0;">
+                    <p style="font-size: 1.2rem; color: var(--color-text-muted); line-height: 1.8; max-width: 800px; margin: 0 auto;">
+                        La capacitancia de un capacitor no es un valor fijo. Depende de <strong style="color: #EEF2FF;">tres factores físicos</strong> fundamentales. 
+                        Modificar cualquiera de ellos cambia la cantidad de energía que el capacitor puede almacenar.
+                    </p>
+                </div>
+
+                <!-- Los 3 Factores (Tarjetas con ejemplos) -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-bottom: 32px;">
+                    
+                    <!-- Factor 1: Área -->
+                    <div style="background: rgba(255, 255, 255, 0.04); padding: 28px; border-radius: 16px; border: 1px solid rgba(241, 196, 15, 0.2); text-align: center;">
+                        <div style="font-size: 3.2rem; margin-bottom: 4px;">📐</div>
+                        <h4 style="font-size: 1.3rem; font-weight: 700; color: #EEF2FF; margin-bottom: 6px;">Área de las Placas</h4>
+                        <p style="font-size: 1rem; color: var(--color-text-muted); line-height: 1.6;">
+                            A <strong style="color: #F1C40F;">mayor área</strong> de las placas conductoras, <strong style="color: #EEF2FF;">mayor capacitancia</strong>. 
+                            Más espacio físico permite almacenar más cargas eléctricas.
+                        </p>
+                        <div style="margin-top: 12px; padding: 10px; background: rgba(255,255,255,0.03); border-radius: 8px; border-left: 3px solid #F1C40F;">
+                            <p style="font-size: 0.9rem; color: #94A3B8; text-align: left; margin: 0;">
+                                <strong style="color: #EEF2FF;">📌 Ejemplo:</strong> Un capacitor con placas del tamaño de una hoja de papel tiene mayor capacitancia que uno con placas del tamaño de una moneda.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Factor 2: Distancia -->
+                    <div style="background: rgba(255, 255, 255, 0.04); padding: 28px; border-radius: 16px; border: 1px solid rgba(241, 196, 15, 0.2); text-align: center;">
+                        <div style="font-size: 3.2rem; margin-bottom: 4px;">↔️</div>
+                        <h4 style="font-size: 1.3rem; font-weight: 700; color: #EEF2FF; margin-bottom: 6px;">Distancia entre Placas</h4>
+                        <p style="font-size: 1rem; color: var(--color-text-muted); line-height: 1.6;">
+                            A <strong style="color: #F1C40F;">menor distancia</strong> entre placas, <strong style="color: #EEF2FF;">mayor capacitancia</strong>. 
+                            El campo eléctrico se vuelve más intenso al estar las cargas más cerca.
+                        </p>
+                        <div style="margin-top: 12px; padding: 10px; background: rgba(255,255,255,0.03); border-radius: 8px; border-left: 3px solid #F1C40F;">
+                            <p style="font-size: 0.9rem; color: #94A3B8; text-align: left; margin: 0;">
+                                <strong style="color: #EEF2FF;">📌 Ejemplo:</strong> Si acercas las placas a la mitad de la distancia original, la capacitancia se duplica.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Factor 3: Dieléctrico -->
+                    <div style="background: rgba(255, 255, 255, 0.04); padding: 28px; border-radius: 16px; border: 1px solid rgba(241, 196, 15, 0.2); text-align: center;">
+                        <div style="font-size: 3.2rem; margin-bottom: 4px;">🧊</div>
+                        <h4 style="font-size: 1.3rem; font-weight: 700; color: #EEF2FF; margin-bottom: 6px;">Material Dieléctrico</h4>
+                        <p style="font-size: 1rem; color: var(--color-text-muted); line-height: 1.6;">
+                            El dieléctrico es el aislante entre placas. Un material con <strong style="color: #F1C40F;">mayor constante dieléctrica (εᵣ)</strong> 
+                            <strong style="color: #EEF2FF;">aumenta la capacitancia</strong> al reducir el campo eléctrico interno.
+                        </p>
+                        <div style="margin-top: 12px; padding: 10px; background: rgba(255,255,255,0.03); border-radius: 8px; border-left: 3px solid #F1C40F;">
+                            <p style="font-size: 0.9rem; color: #94A3B8; text-align: left; margin: 0;">
+                                <strong style="color: #EEF2FF;">📌 Ejemplo:</strong> El aire tiene εᵣ ≈ 1. Si usas vidrio (εᵣ ≈ 5-10), la capacitancia puede aumentar entre 5 y 10 veces.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Fórmula resumen -->
+                <div style="background: rgba(255, 255, 255, 0.04); padding: 16px 24px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.06); text-align: center; margin-bottom: 24px;">
+                    <p style="font-size: 1.2rem; color: var(--color-text-muted);">
+                        <strong style="color: #EEF2FF;">Fórmula general:</strong> 
+                        <span style="font-family: monospace; font-size: 1.4rem; color: #F1C40F; background: rgba(0,0,0,0.3); padding: 4px 12px; border-radius: 6px;">
+                            C = ε₀ · εᵣ · (A / d)
+                        </span>
+                    </p>
+                    <p style="font-size: 0.9rem; color: var(--color-text-muted); margin-top: 4px;">
+                        (ε₀ = permitividad del vacío, εᵣ = constante dieléctrica, A = área, d = distancia)
+                    </p>
+                </div>
+
+                <!-- Botones de navegación -->
+                <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 24px;">
+                    <a href="../index.html" class="btn btn-outline" style="display: inline-flex; align-items: center; gap: 8px;">
+                        ⬅ Volver al Inicio
+                    </a>
+                    <a href="tema-04.html" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
+                        Siguiente Tema ➡
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONFIGURACIÓN DE PARTÍCULAS (Tema 3 - Amarillo) ===== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof particlesJS !== 'undefined') {
+                particlesJS("particles-js", {
+                    "particles": {
+                        "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+                        "color": { "value": "#F1C40F" },
+                        "shape": { "type": "circle" },
+                        "opacity": { "value": 0.5, "random": false },
+                        "size": { "value": 3, "random": true },
+                        "line_linked": {
+                            "enable": true,
+                            "distance": 150,
+                            "color": "#F1C40F",
+                            "opacity": 0.4,
+                            "width": 1
+                        },
+                        "move": {
+                            "enable": true,
+                            "speed": 2,
+                            "direction": "none",
+                            "random": false,
+                            "straight": false,
+                            "out_mode": "out",
+                            "bounce": false
+                        }
+                    },
+                    "interactivity": {
+                        "detect_on": "canvas",
+                        "events": {
+                            "onhover": { "enable": true, "mode": "grab" },
+                            "onclick": { "enable": true, "mode": "push" }
+                        },
+                        "modes": {
+                            "grab": { "distance": 140, "line_linked": { "opacity": 1 } },
+                            "push": { "particles_nb": 4 }
+                        }
+                    },
+                    "retina_detect": true
+                });
+            } else {
+                console.warn("La librería particles.js no se cargó correctamente.");
+            }
+        });
+    </script>
+
+    <!-- ===== JS Principal ===== -->
+    <script src="../js/main.js"></script>
+
+</body>
+</html>

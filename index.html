@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Capacitores Mixtos - Proyecto Física</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    
+    <!-- Librería de Partículas -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+
+    <!-- ===== FONDO DE PARTÍCULAS ===== -->
+    <div id="particles-js"></div>
+
+    <!-- ===== OVERLAY DE GRADIENTE ===== -->
+    <div class="bg-overlay"></div>
+
+    <!-- ===== HEADER / NAVEGACIÓN ===== -->
+    <header class="site-header" role="banner">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">Capacitores Mixtos</span>
+                </a>
+            </div>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="#temas">Temas</a></li>
+                    <li><a href="#about">Acerca de</a></li>
+                </ul>
+            </nav>
+            <button class="color-toggle" id="colorToggle" aria-label="Abrir editor de colores">
+                <span>🎨</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <div class="container hero-container">
+            <div class="hero-content glass-card">
+                <span class="hero-tag">Proyecto Final de Física</span>
+                <h1 class="hero-title">Capacitores <span>Mixtos</span></h1>
+                <p class="hero-subtitle">Serie y Paralelo · Tema 3</p>
+                <p class="hero-description">
+                    Una presentación interactiva sobre el comportamiento de los capacitores
+                    en configuraciones mixtas, con teoría, fórmulas, ejercicios resueltos
+                    y simulaciones.
+                </p>
+                <div class="hero-badges">
+                    <span class="badge">Joshua</span>
+                    <span class="badge">Evans</span>
+                    <span class="badge">Johan</span>
+                    <span class="badge">Rina</span>
+                </div>
+                <a href="#temas" class="btn btn-primary">Explorar Temas</a>
+            </div>
+            <div class="hero-visual glass-card">
+                <div class="hero-circuit">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Líneas del circuito -->
+                        <line x1="50" y1="150" x2="120" y2="150" stroke="#0EA5E9" stroke-width="3"/>
+                        <line x1="120" y1="150" x2="120" y2="80" stroke="#0EA5E9" stroke-width="3"/>
+                        <line x1="120" y1="80" x2="200" y2="80" stroke="#0EA5E9" stroke-width="3"/>
+                        <line x1="200" y1="80" x2="200" y2="150" stroke="#0EA5E9" stroke-width="3"/>
+                        <line x1="200" y1="150" x2="280" y2="150" stroke="#0EA5E9" stroke-width="3"/>
+                        <line x1="280" y1="150" x2="280" y2="80" stroke="#0EA5E9" stroke-width="3"/>
+                        <line x1="280" y1="80" x2="350" y2="80" stroke="#0EA5E9" stroke-width="3"/>
+                        <line x1="50" y1="150" x2="50" y2="220" stroke="#0EA5E9" stroke-width="3"/>
+                        <line x1="50" y1="220" x2="120" y2="220" stroke="#0EA5E9" stroke-width="3"/>
+                        <line x1="120" y1="220" x2="120" y2="150" stroke="#0EA5E9" stroke-width="3"/>
+                        <!-- Capacitores -->
+                        <rect x="105" y="60" width="30" height="20" rx="2" fill="#10B981" stroke="#0EA5E9" stroke-width="2"/>
+                        <rect x="185" y="60" width="30" height="20" rx="2" fill="#10B981" stroke="#0EA5E9" stroke-width="2"/>
+                        <rect x="265" y="60" width="30" height="20" rx="2" fill="#10B981" stroke="#0EA5E9" stroke-width="2"/>
+                        <rect x="105" y="200" width="30" height="20" rx="2" fill="#10B981" stroke="#0EA5E9" stroke-width="2"/>
+                        <rect x="185" y="200" width="30" height="20" rx="2" fill="#10B981" stroke="#0EA5E9" stroke-width="2"/>
+                        <rect x="265" y="200" width="30" height="20" rx="2" fill="#10B981" stroke="#0EA5E9" stroke-width="2"/>
+                        <!-- Fuente -->
+                        <circle cx="350" cy="80" r="15" fill="#A78BFA" stroke="#7C8CFF" stroke-width="2"/>
+                        <text x="345" y="85" font-size="12" fill="#fff" font-weight="bold">V</text>
+                        <!-- Electrones animados -->
+                        <circle class="electron" r="6" fill="#FBBF24">
+                            <animateMotion dur="4s" repeatCount="indefinite" path="M50,150 L120,150 L120,80 L200,80 L200,150 L280,150 L280,80 L350,80"/>
+                        </circle>
+                        <circle class="electron" r="6" fill="#FBBF24">
+                            <animateMotion dur="4s" repeatCount="indefinite" begin="2s" path="M50,150 L120,150 L120,80 L200,80 L200,150 L280,150 L280,80 L350,80"/>
+                        </circle>
+                        <circle class="electron" r="6" fill="#FBBF24">
+                            <animateMotion dur="4s" repeatCount="indefinite" begin="1s" path="M50,150 L50,220 L120,220 L120,150"/>
+                        </circle>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TEMAS (11 TEMAS EXACTOS) ===== -->
+    <section class="temas" id="temas">
+        <div class="container">
+            <div class="section-header glass-card">
+                <h2>Contenido de la Presentación</h2>
+                <p>11 diapositivas organizadas para tu exposición</p>
+            </div>
+
+            <div class="temas-grid">
+
+                <!-- Tema 01 -->
+                <article class="tema-card glass-card">
+                    <div class="tema-number">01</div>
+                    <h3>Definición de Capacitor</h3>
+                    <p>Qué es un capacitor, su estructura y funcionamiento básico.</p>
+                    <a href="temas/tema-01.html" class="btn btn-outline">Ver Tema</a>
+                </article>
+
+                <!-- Tema 02 -->
+                <article class="tema-card glass-card">
+                    <div class="tema-number">02</div>
+                    <h3>Historia Breve</h3>
+                    <p>Von Kleist, Franklin y el origen del capacitor.</p>
+                    <a href="temas/tema-02.html" class="btn btn-outline">Ver Tema</a>
+                </article>
+
+                <!-- Tema 03 -->
+                <article class="tema-card glass-card">
+                    <div class="tema-number">03</div>
+                    <h3>Factores que afectan la capacitancia</h3>
+                    <p>Área, distancia y dieléctrico.</p>
+                    <a href="temas/tema-03.html" class="btn btn-outline">Ver Tema</a>
+                </article>
+
+                <!-- Tema 04 -->
+                <article class="tema-card glass-card">
+                    <div class="tema-number">04</div>
+                    <h3>Tipos de Capacitores</h3>
+                    <p>Cerámicos, electrolíticos, tantalio, poliéster y supercapacitores.</p>
+                    <a href="temas/tema-04.html" class="btn btn-outline">Ver Tema</a>
+                </article>
+
+                <!-- Tema 05 -->
+                <article class="tema-card glass-card">
+                    <div class="tema-number">05</div>
+                    <h3>Unidades de Medida</h3>
+                    <p>Faradio, microfaradio, nanofaradio y picofaradio.</p>
+                    <a href="temas/tema-05.html" class="btn btn-outline">Ver Tema</a>
+                </article>
+
+                <!-- Tema 06 -->
+                <article class="tema-card glass-card">
+                    <div class="tema-number">06</div>
+                    <h3>Fórmulas Clave</h3>
+                    <p>Serie, paralelo, energía, carga y reactancia.</p>
+                    <a href="temas/tema-06.html" class="btn btn-outline">Ver Tema</a>
+                </article>
+
+                <!-- Tema 07 -->
+                <article class="tema-card glass-card">
+                    <div class="tema-number">07</div>
+                    <h3>Importancia en Física</h3>
+                    <p>Almacenamiento de energía, comportamiento DC/AC, constante de tiempo.</p>
+                    <a href="temas/tema-07.html" class="btn btn-outline">Ver Tema</a>
+                </article>
+
+                <!-- Tema 08 -->
+                <article class="tema-card glass-card">
+                    <div class="tema-number">08</div>
+                    <h3>Circuito 1 — Desarrollo Manual</h3>
+                    <p>Red mixta con 5 capacitores y fuente DC de 12V.</p>
+                    <a href="temas/tema-08.html" class="btn btn-outline">Ver Tema</a>
+                </article>
+
+                <!-- Tema 09 -->
+                <article class="tema-card glass-card">
+                    <div class="tema-number">09</div>
+                    <h3>Circuito 2 — Desarrollo Manual</h3>
+                    <p>Red mixta con 6 capacitores y fuente AC de 10V @ 60Hz.</p>
+                    <a href="temas/tema-09.html" class="btn btn-outline">Ver Tema</a>
+                </article>
+
+                <!-- Tema 10 -->
+                <article class="tema-card glass-card">
+                    <div class="tema-number">10</div>
+                    <h3>Tabla Comparativa</h3>
+                    <p>Comparación de resultados entre Circuito 1 y Circuito 2.</p>
+                    <a href="temas/tema-10.html" class="btn btn-outline">Ver Tema</a>
+                </article>
+
+                <!-- Tema 11 -->
+                <article class="tema-card glass-card">
+                    <div class="tema-number">11</div>
+                    <h3>Conclusiones y Cierre</h3>
+                    <p>Aprendizajes clave, agradecimientos y preguntas.</p>
+                    <a href="temas/tema-11.html" class="btn btn-outline">Ver Tema</a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ACERCA DE ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content glass-card">
+                <h2>Acerca de este Proyecto</h2>
+                <p>
+                    Este sitio web fue diseñado como apoyo visual para la presentación
+                    del proyecto final de Física sobre <strong>Capacitores Mixtos</strong>.
+                    Contiene toda la teoría, fórmulas, ejercicios resueltos y resultados
+                    necesarios para la exposición.
+                </p>
+                <div class="about-features">
+                    <div class="feature">
+                        <span>📚</span>
+                        <h4>Teoría Completa</h4>
+                        <p>Definiciones, tipos y factores clave</p>
+                    </div>
+                    <div class="feature">
+                        <span>🧮</span>
+                        <h4>Ejercicios Resueltos</h4>
+                        <p>Desarrollo paso a paso de 2 circuitos</p>
+                    </div>
+                    <div class="feature">
+                        <span>🎨</span>
+                        <h4>Editor de Colores</h4>
+                        <p>Personaliza la paleta visual del sitio</p>
+                    </div>
+                    <div class="feature">
+                        <span>📱</span>
+                        <h4>Responsive Design</h4>
+                        <p>Se adapta a cualquier dispositivo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-info">
+                <p class="footer-title">⚡ Capacitores Mixtos</p>
+                <p class="footer-sub">Proyecto Final de Física · Tema 3</p>
+                <p class="footer-authors">Joshua · Evans · Johan · Rina</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Inicio</a>
+                <a href="#temas">Temas</a>
+                <a href="#about">Acerca de</a>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 · Todos los derechos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== JS ===== -->
+    <script src="js/main.js"></script>
+
+    <!-- ===== CONFIGURACIÓN DE PARTÍCULAS ===== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof particlesJS !== 'undefined') {
+                particlesJS("particles-js", {
+                    "particles": {
+                        "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+                        "color": { "value": "#0EA5E9" },
+                        "shape": { "type": "circle" },
+                        "opacity": { "value": 0.5, "random": false },
+                        "size": { "value": 3, "random": true },
+                        "line_linked": {
+                            "enable": true,
+                            "distance": 150,
+                            "color": "#A78BFA",
+                            "opacity": 0.4,
+                            "width": 1
+                        },
+                        "move": {
+                            "enable": true,
+                            "speed": 2,
+                            "direction": "none",
+                            "random": false,
+                            "straight": false,
+                            "out_mode": "out",
+                            "bounce": false
+                        }
+                    },
+                    "interactivity": {
+                        "detect_on": "canvas",
+                        "events": {
+                            "onhover": { "enable": true, "mode": "grab" },
+                            "onclick": { "enable": true, "mode": "push" }
+                        },
+                        "modes": {
+                            "grab": { "distance": 140, "line_linked": { "opacity": 1 } },
+                            "push": { "particles_nb": 4 }
+                        }
+                    },
+                    "retina_detect": true
+                });
+            } else {
+                console.warn("La librería particles.js no se cargó correctamente.");
+            }
+        });
+    </script>
+
+</body>
+</html>

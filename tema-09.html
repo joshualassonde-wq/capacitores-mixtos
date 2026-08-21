@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tema 9 - Circuito 2 (AC Mixto)</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    
+    <!-- Librería de Partículas -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+
+    <!-- ===== FONDO DE PARTÍCULAS (Color Azul profundo para Tema 9) ===== -->
+    <div id="particles-js"></div>
+
+    <!-- ===== OVERLAY DE GRADIENTE ===== -->
+    <div class="bg-overlay"></div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="../index.html">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">Capacitores Mixtos</span>
+                </a>
+            </div>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../index.html#temas">Temas</a></li>
+                    <li><a href="../index.html#about">Acerca de</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== CONTENIDO DEL TEMA 9 (Problema 2 completo en 1 diapositiva) ===== -->
+    <section class="hero" style="min-height: 100vh; display: flex; align-items: center; padding-top: 80px;">
+        <div class="container">
+            
+            <!-- Tarjeta principal -->
+            <div class="glass-card" style="max-width: 1100px; margin: 0 auto; padding: 48px;">
+
+                <!-- Etiqueta del tema -->
+                <span class="hero-tag" style="background: rgba(41, 128, 185, 0.15); border-color: rgba(41, 128, 185, 0.3); color: #2980B9;">
+                    Tema 09
+                </span>
+                
+                <!-- Título -->
+                <h1 class="hero-title" style="font-size: 2.8rem; margin-bottom: 16px; line-height: 1.2;">
+                    Circuito 2 <span style="background: linear-gradient(135deg, #2980B9, #3498DB); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">(AC Mixto)</span>
+                </h1>
+                
+                <!-- ENUNCIADO -->
+                <div style="margin: 16px 0 24px 0; background: rgba(41, 128, 185, 0.05); padding: 20px 24px; border-radius: 12px; border: 1px solid rgba(41, 128, 185, 0.1);">
+                    <h3 style="font-size: 1.2rem; font-weight: 600; color: #EEF2FF;">📌 Enunciado del Problema</h3>
+                    <p style="font-size: 1.1rem; color: var(--color-text-muted); line-height: 1.8; margin: 8px 0 0 0;">
+                        Un circuito con fuente <strong style="color: #2980B9;">AC de 10V @ 60Hz</strong>, donde <strong style="color: #EEF2FF;">C1=4.7uF</strong> y <strong style="color: #EEF2FF;">C2=6.8uF</strong> están en paralelo; esa combinación está en serie con <strong style="color: #EEF2FF;">C3=2.2uF</strong>; luego en paralelo con <strong style="color: #EEF2FF;">C4=10uF</strong>; y finalmente en serie con <strong style="color: #EEF2FF;">C5=3.3uF</strong> y <strong style="color: #EEF2FF;">C6=1uF</strong> en paralelo. Calcular la capacitancia total, la reactancia capacitiva y la corriente del circuito.
+                    </p>
+                </div>
+
+                <!-- DESARROLLO PASO A PASO -->
+                <div style="margin: 16px 0 24px 0;">
+                    <h3 style="font-size: 1.2rem; font-weight: 600; color: #EEF2FF; margin-bottom: 12px;">🧮 Resolución Paso a Paso</h3>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        
+                        <!-- Columna Izquierda -->
+                        <div>
+                            <div style="background: rgba(255, 255, 255, 0.04); padding: 16px; border-radius: 12px; border: 1px solid rgba(41, 128, 185, 0.1); margin-bottom: 16px;">
+                                <h4 style="font-size: 1rem; font-weight: 600; color: #2980B9;">Paso 1: Rama A (Paralelo)</h4>
+                                <p style="font-size: 1rem; color: var(--color-text-muted); line-height: 1.6;">
+                                    C1 (4.7uF) en paralelo con C2 (6.8uF):<br>
+                                    <span style="font-family: monospace;">
+                                        CA = 4.7 + 6.8 = 11.5
+                                    </span><br>
+                                    <strong style="color: #EEF2FF;">CA = 11.5uF</strong>
+                                </p>
+                            </div>
+                            <div style="background: rgba(255, 255, 255, 0.04); padding: 16px; border-radius: 12px; border: 1px solid rgba(41, 128, 185, 0.1); margin-bottom: 16px;">
+                                <h4 style="font-size: 1rem; font-weight: 600; color: #2980B9;">Paso 2: CA + C3 (Serie)</h4>
+                                <p style="font-size: 1rem; color: var(--color-text-muted); line-height: 1.6;">
+                                    CA (11.5uF) en serie con C3 (2.2uF):<br>
+                                    <span style="font-family: monospace;">
+                                        1/CA3 = 1/11.5 + 1/2.2 = (2.2 + 11.5)/25.3 = 13.7/25.3
+                                    </span><br>
+                                    <span style="font-family: monospace;">
+                                        CA3 = 25.3/13.7 = 1.85
+                                    </span><br>
+                                    <strong style="color: #EEF2FF;">CA3 = 1.85uF</strong>
+                                </p>
+                            </div>
+                            <div style="background: rgba(255, 255, 255, 0.04); padding: 16px; border-radius: 12px; border: 1px solid rgba(41, 128, 185, 0.1); margin-bottom: 16px;">
+                                <h4 style="font-size: 1rem; font-weight: 600; color: #2980B9;">Paso 3: CA3 + C4 (Paralelo)</h4>
+                                <p style="font-size: 1rem; color: var(--color-text-muted); line-height: 1.6;">
+                                    CA3 (1.85uF) en paralelo con C4 (10uF):<br>
+                                    <span style="font-family: monospace;">
+                                        CA34 = 1.85 + 10 = 11.85
+                                    </span><br>
+                                    <strong style="color: #EEF2FF;">CA34 = 11.85uF</strong>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Columna Derecha -->
+                        <div>
+                            <div style="background: rgba(255, 255, 255, 0.04); padding: 16px; border-radius: 12px; border: 1px solid rgba(41, 128, 185, 0.1); margin-bottom: 16px;">
+                                <h4 style="font-size: 1rem; font-weight: 600; color: #2980B9;">Paso 4: Rama B (Paralelo)</h4>
+                                <p style="font-size: 1rem; color: var(--color-text-muted); line-height: 1.6;">
+                                    C5 (3.3uF) en paralelo con C6 (1uF):<br>
+                                    <span style="font-family: monospace;">
+                                        CB = 3.3 + 1 = 4.3
+                                    </span><br>
+                                    <strong style="color: #EEF2FF;">CB = 4.3uF</strong>
+                                </p>
+                            </div>
+                            <div style="background: rgba(255, 255, 255, 0.04); padding: 16px; border-radius: 12px; border: 1px solid rgba(41, 128, 185, 0.1); margin-bottom: 16px;">
+                                <h4 style="font-size: 1rem; font-weight: 600; color: #2980B9;">Paso 5: Capacitancia Total</h4>
+                                <p style="font-size: 1rem; color: var(--color-text-muted); line-height: 1.6;">
+                                    CA34 (11.85uF) en serie con CB (4.3uF):<br>
+                                    <span style="font-family: monospace;">
+                                        1/Ceq = 1/11.85 + 1/4.3 = (4.3 + 11.85)/50.96 = 16.15/50.96
+                                    </span><br>
+                                    <span style="font-family: monospace;">
+                                        Ceq = 50.96/16.15 = 3.16
+                                    </span><br>
+                                    <strong style="color: #EEF2FF;">Ceq = 3.16uF</strong>
+                                </p>
+                            </div>
+                            <div style="background: rgba(255, 255, 255, 0.04); padding: 16px; border-radius: 12px; border: 1px solid rgba(41, 128, 185, 0.1);">
+                                <h4 style="font-size: 1rem; font-weight: 600; color: #2980B9;">Paso 6: Reactancia y Corriente</h4>
+                                <p style="font-size: 1rem; color: var(--color-text-muted); line-height: 1.6;">
+                                    <strong>Reactancia (Xc):</strong><br>
+                                    <span style="font-family: monospace;">
+                                        Xc = 1 / (2 · π · f · Ceq)
+                                    </span><br>
+                                    <span style="font-family: monospace;">
+                                        Xc = 1 / (2 · π · 60 · 3.16e-6) = 840.3
+                                    </span><br>
+                                    <strong style="color: #EEF2FF;">Xc = 840.3 Ohm</strong><br><br>
+                                    <strong>Corriente (I):</strong><br>
+                                    <span style="font-family: monospace;">
+                                        I = V / Xc = 10 / 840.3 = 0.0119 A
+                                    </span><br>
+                                    <strong style="color: #EEF2FF;">I = 11.9 mA</strong>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RESULTADO FINAL RESALTADO -->
+                <div style="background: rgba(41, 128, 185, 0.15); padding: 16px 24px; border-radius: 12px; border: 2px solid #2980B9; text-align: center; margin-bottom: 24px;">
+                    <p style="font-size: 1.4rem; color: #EEF2FF; margin: 0; font-weight: 700;">
+                        ✅ Resultado Final: Ceq = 3.16 uF &nbsp;|&nbsp; Xc = 840.3 Ω &nbsp;|&nbsp; I = 11.9 mA
+                    </p>
+                </div>
+
+                <!-- Botones de navegación -->
+                <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 24px;">
+                    <a href="../index.html" class="btn btn-outline" style="display: inline-flex; align-items: center; gap: 8px;">
+                        ⬅ Volver al Inicio
+                    </a>
+                    <a href="tema-10.html" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
+                        Siguiente Tema ➡
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONFIGURACIÓN DE PARTÍCULAS (Tema 9 - Azul profundo) ===== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof particlesJS !== 'undefined') {
+                particlesJS("particles-js", {
+                    "particles": {
+                        "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+                        "color": { "value": "#2980B9" },
+                        "shape": { "type": "circle" },
+                        "opacity": { "value": 0.5, "random": false },
+                        "size": { "value": 3, "random": true },
+                        "line_linked": {
+                            "enable": true,
+                            "distance": 150,
+                            "color": "#2980B9",
+                            "opacity": 0.4,
+                            "width": 1
+                        },
+                        "move": {
+                            "enable": true,
+                            "speed": 2,
+                            "direction": "none",
+                            "random": false,
+                            "straight": false,
+                            "out_mode": "out",
+                            "bounce": false
+                        }
+                    },
+                    "interactivity": {
+                        "detect_on": "canvas",
+                        "events": {
+                            "onhover": { "enable": true, "mode": "grab" },
+                            "onclick": { "enable": true, "mode": "push" }
+                        },
+                        "modes": {
+                            "grab": { "distance": 140, "line_linked": { "opacity": 1 } },
+                            "push": { "particles_nb": 4 }
+                        }
+                    },
+                    "retina_detect": true
+                });
+            } else {
+                console.warn("La librería particles.js no se cargó correctamente.");
+            }
+        });
+    </script>
+
+    <!-- ===== JS Principal ===== -->
+    <script src="../js/main.js"></script>
+
+</body>
+</html>

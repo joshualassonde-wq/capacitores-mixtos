@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tema 2 - Historia Breve</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    
+    <!-- Librería de Partículas -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+
+    <!-- ===== FONDO DE PARTÍCULAS (Color Naranja/Dorado para Tema 2) ===== -->
+    <div id="particles-js"></div>
+
+    <!-- ===== OVERLAY DE GRADIENTE ===== -->
+    <div class="bg-overlay"></div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="../index.html">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">Capacitores Mixtos</span>
+                </a>
+            </div>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../index.html#temas">Temas</a></li>
+                    <li><a href="../index.html#about">Acerca de</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== CONTENIDO DEL TEMA 2 (CON TARJETAS MÁS GRANDES Y LEGIBLES) ===== -->
+    <section class="hero" style="min-height: 100vh; display: flex; align-items: center; padding-top: 80px;">
+        <div class="container">
+            
+            <!-- Tarjeta principal -->
+            <div class="glass-card" style="max-width: 1000px; margin: 0 auto; padding: 48px;">
+
+                <!-- Etiqueta del tema -->
+                <span class="hero-tag" style="background: rgba(243, 156, 18, 0.15); border-color: rgba(243, 156, 18, 0.3); color: #F39C12;">
+                    Tema 02
+                </span>
+                
+                <!-- Título -->
+                <h1 class="hero-title" style="font-size: 3.2rem; margin-bottom: 16px; line-height: 1.2;">
+                    Historia <span style="background: linear-gradient(135deg, #F39C12, #F1C40F); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Breve</span>
+                </h1>
+                
+                <!-- Texto introductorio -->
+                <div style="margin: 24px 0 32px 0;">
+                    <p style="font-size: 1.2rem; color: var(--color-text-muted); line-height: 1.8;">
+                        El capacitor no fue inventado en un solo día. Su historia comienza en el siglo XVIII con experimentos sobre electricidad estática, donde varios científicos clave sentaron las bases de lo que hoy conocemos como almacenamiento de carga.
+                    </p>
+                </div>
+
+                <!-- Línea de tiempo (3 hitos históricos) - MODIFICADA PARA SER MÁS GRANDE Y LEGIBLE -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-bottom: 32px;">
+                    
+                    <!-- Hito 1 -->
+                    <div style="background: rgba(255, 255, 255, 0.04); padding: 28px; border-radius: 16px; border: 1px solid rgba(243, 156, 18, 0.2); text-align: center;">
+                        <div style="font-size: 2rem; font-weight: 800; color: #F39C12; margin-bottom: 6px;">1745</div>
+                        <h4 style="font-size: 1.2rem; font-weight: 600; color: #EEF2FF; margin-bottom: 10px;">Ewald von Kleist</h4>
+                        <p style="font-size: 1rem; color: var(--color-text-muted); line-height: 1.6;">
+                            Descubrió accidentalmente que podía almacenar electricidad en una botella de vidrio con agua y un clavo (precursor de la botella de Leyden).
+                        </p>
+                    </div>
+
+                    <!-- Hito 2 -->
+                    <div style="background: rgba(255, 255, 255, 0.04); padding: 28px; border-radius: 16px; border: 1px solid rgba(243, 156, 18, 0.2); text-align: center;">
+                        <div style="font-size: 2rem; font-weight: 800; color: #F39C12; margin-bottom: 6px;">1746</div>
+                        <h4 style="font-size: 1.2rem; font-weight: 600; color: #EEF2FF; margin-bottom: 10px;">Pieter van Musschenbroek</h4>
+                        <p style="font-size: 1rem; color: var(--color-text-muted); line-height: 1.6;">
+                            Perfeccionó el invento de Von Kleist en la Universidad de Leyden, creando la famosa <strong>"Botella de Leyden"</strong>, el primer capacitor de la historia.
+                        </p>
+                    </div>
+
+                    <!-- Hito 3 -->
+                    <div style="background: rgba(255, 255, 255, 0.04); padding: 28px; border-radius: 16px; border: 1px solid rgba(243, 156, 18, 0.2); text-align: center;">
+                        <div style="font-size: 2rem; font-weight: 800; color: #F39C12; margin-bottom: 6px;">1747</div>
+                        <h4 style="font-size: 1.2rem; font-weight: 600; color: #EEF2FF; margin-bottom: 10px;">Benjamin Franklin</h4>
+                        <p style="font-size: 1rem; color: var(--color-text-muted); line-height: 1.6;">
+                            Demostró que la carga se almacena en el vidrio (dieléctrico), no en el agua. Acuñó el término <strong>"condensador"</strong> y sentó las bases eléctricas.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Botones de navegación -->
+                <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 24px;">
+                    <a href="../index.html" class="btn btn-outline" style="display: inline-flex; align-items: center; gap: 8px;">
+                        ⬅ Volver al Inicio
+                    </a>
+                    <a href="tema-03.html" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
+                        Siguiente Tema ➡
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONFIGURACIÓN DE PARTÍCULAS (Tema 2 - Naranja/Dorado) ===== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof particlesJS !== 'undefined') {
+                particlesJS("particles-js", {
+                    "particles": {
+                        "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+                        "color": { "value": "#F39C12" },
+                        "shape": { "type": "circle" },
+                        "opacity": { "value": 0.5, "random": false },
+                        "size": { "value": 3, "random": true },
+                        "line_linked": {
+                            "enable": true,
+                            "distance": 150,
+                            "color": "#F39C12",
+                            "opacity": 0.4,
+                            "width": 1
+                        },
+                        "move": {
+                            "enable": true,
+                            "speed": 2,
+                            "direction": "none",
+                            "random": false,
+                            "straight": false,
+                            "out_mode": "out",
+                            "bounce": false
+                        }
+                    },
+                    "interactivity": {
+                        "detect_on": "canvas",
+                        "events": {
+                            "onhover": { "enable": true, "mode": "grab" },
+                            "onclick": { "enable": true, "mode": "push" }
+                        },
+                        "modes": {
+                            "grab": { "distance": 140, "line_linked": { "opacity": 1 } },
+                            "push": { "particles_nb": 4 }
+                        }
+                    },
+                    "retina_detect": true
+                });
+            } else {
+                console.warn("La librería particles.js no se cargó correctamente.");
+            }
+        });
+    </script>
+
+    <!-- ===== JS Principal ===== -->
+    <script src="../js/main.js"></script>
+
+</body>
+</html>

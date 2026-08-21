@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tema 11 - Conclusión Final y Cierre</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    
+    <!-- Librería de Partículas -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+
+    <!-- ===== FONDO DE PARTÍCULAS ===== -->
+    <div id="particles-js"></div>
+
+    <!-- ===== OVERLAY DE GRADIENTE ===== -->
+    <div class="bg-overlay"></div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="../index.html">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">Capacitores Mixtos</span>
+                </a>
+            </div>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../index.html#temas">Temas</a></li>
+                    <li><a href="../index.html#about">Acerca de</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== CONTENIDO DEL TEMA 11 (SOLO CONCLUSIÓN FINAL + FRASE) ===== -->
+    <section class="hero" style="min-height: 100vh; display: flex; align-items: center; padding-top: 80px;">
+        <div class="container">
+            
+            <!-- Tarjeta principal -->
+            <div class="glass-card" style="max-width: 900px; margin: 0 auto; padding: 48px; text-align: center;">
+
+                <!-- Etiqueta del tema -->
+                <span class="hero-tag" style="background: rgba(155, 89, 182, 0.15); border-color: rgba(155, 89, 182, 0.3); color: #9B59B6;">
+                    Tema 11
+                </span>
+                
+                <!-- Título -->
+                <h1 class="hero-title" style="font-size: 3.2rem; margin-bottom: 16px; line-height: 1.2;">
+                    <span style="background: linear-gradient(135deg, #9B59B6, #8E44AD); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Conclusión</span> Final
+                </h1>
+                
+                <!-- Párrafo de conclusión general (El único párrafo) -->
+                <div style="margin: 24px 0 32px 0;">
+                    <p style="font-size: 1.2rem; color: var(--color-text-muted); line-height: 1.8; max-width: 700px; margin: 0 auto;">
+                        El dominio del análisis de capacitores en configuraciones mixtas es una habilidad esencial para cualquier estudiante de física e ingeniería, ya que forma la base para comprender circuitos más complejos que incluyen resistencias, inductores y semiconductores.
+                    </p>
+                </div>
+
+                <!-- CIERRE CON FRASE CÉLEBRE (El físico) -->
+                <div style="background: rgba(155, 89, 182, 0.08); padding: 30px 24px; border-radius: 16px; border: 1px solid rgba(155, 89, 182, 0.15); text-align: center; margin-bottom: 32px;">
+                    <p style="font-size: 1.4rem; font-style: italic; color: #EEF2FF; line-height: 1.6; margin: 0 0 12px 0;">
+                        "La imaginación es más importante que el conocimiento. El conocimiento es limitado, mientras que la imaginación abarca el mundo entero."
+                    </p>
+                    <p style="font-size: 1.1rem; color: var(--color-text-muted); margin: 0;">
+                        — <strong style="color: #9B59B6;">Albert Einstein</strong>
+                    </p>
+                </div>
+
+                <!-- Agradecimientos finales (Los nombres) -->
+                <div style="text-align: center; margin-bottom: 24px;">
+                    <p style="font-size: 1.2rem; color: var(--color-text-muted);">
+                        Gracias por su atención. <br>
+                        <span style="font-size: 1rem; color: #9B59B6;">Joshua · Evans · Johan · Rina</span>
+                    </p>
+                </div>
+
+                <!-- Botón de navegación -->
+                <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 24px;">
+                    <a href="../index.html" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
+                        ⚡ Volver al Inicio
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONFIGURACIÓN DE PARTÍCULAS (Tema 11 - Morado claro) ===== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof particlesJS !== 'undefined') {
+                particlesJS("particles-js", {
+                    "particles": {
+                        "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+                        "color": { "value": "#9B59B6" },
+                        "shape": { "type": "circle" },
+                        "opacity": { "value": 0.5, "random": false },
+                        "size": { "value": 3, "random": true },
+                        "line_linked": {
+                            "enable": true,
+                            "distance": 150,
+                            "color": "#9B59B6",
+                            "opacity": 0.4,
+                            "width": 1
+                        },
+                        "move": {
+                            "enable": true,
+                            "speed": 2,
+                            "direction": "none",
+                            "random": false,
+                            "straight": false,
+                            "out_mode": "out",
+                            "bounce": false
+                        }
+                    },
+                    "interactivity": {
+                        "detect_on": "canvas",
+                        "events": {
+                            "onhover": { "enable": true, "mode": "grab" },
+                            "onclick": { "enable": true, "mode": "push" }
+                        },
+                        "modes": {
+                            "grab": { "distance": 140, "line_linked": { "opacity": 1 } },
+                            "push": { "particles_nb": 4 }
+                        }
+                    },
+                    "retina_detect": true
+                });
+            } else {
+                console.warn("La librería particles.js no se cargó correctamente.");
+            }
+        });
+    </script>
+
+    <!-- ===== JS Principal ===== -->
+    <script src="../js/main.js"></script>
+
+</body>
+</html>

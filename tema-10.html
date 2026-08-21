@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tema 10 - Tabla Comparativa</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    
+    <!-- Librería de Partículas -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+
+    <!-- ===== FONDO DE PARTÍCULAS (Color Amarillo brillante para Tema 10) ===== -->
+    <div id="particles-js"></div>
+
+    <!-- ===== OVERLAY DE GRADIENTE ===== -->
+    <div class="bg-overlay"></div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="../index.html">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">Capacitores Mixtos</span>
+                </a>
+            </div>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../index.html#temas">Temas</a></li>
+                    <li><a href="../index.html#about">Acerca de</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== CONTENIDO DEL TEMA 10 ===== -->
+    <section class="hero" style="min-height: 100vh; display: flex; align-items: center; padding-top: 80px;">
+        <div class="container">
+            
+            <!-- Tarjeta principal -->
+            <div class="glass-card" style="max-width: 1000px; margin: 0 auto; padding: 48px;">
+
+                <!-- Etiqueta del tema -->
+                <span class="hero-tag" style="background: rgba(241, 196, 15, 0.15); border-color: rgba(241, 196, 15, 0.3); color: #F1C40F;">
+                    Tema 10
+                </span>
+                
+                <!-- Título -->
+                <h1 class="hero-title" style="font-size: 3.2rem; margin-bottom: 16px; line-height: 1.2;">
+                    Tabla <span style="background: linear-gradient(135deg, #F1C40F, #F39C12); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Comparativa</span>
+                </h1>
+                
+                <!-- Introducción -->
+                <div style="margin: 24px 0 24px 0;">
+                    <p style="font-size: 1.2rem; color: var(--color-text-muted); line-height: 1.8; max-width: 800px; margin: 0 auto;">
+                        A continuación se presentan los resultados finales de los dos circuitos analizados, comparando sus principales parámetros eléctricos.
+                    </p>
+                </div>
+
+                <!-- TABLA COMPARATIVA -->
+                <div style="margin: 24px 0 32px 0; overflow-x: auto;">
+                    <table style="width: 100%; border-collapse: collapse; font-size: 1.1rem; color: var(--color-text-muted);">
+                        <thead>
+                            <tr style="border-bottom: 2px solid rgba(241, 196, 15, 0.3);">
+                                <th style="text-align: left; padding: 14px 16px; color: #EEF2FF; font-weight: 600;">Parámetro</th>
+                                <th style="text-align: center; padding: 14px 16px; color: #E74C3C; font-weight: 600;">Circuito 1 (DC)</th>
+                                <th style="text-align: center; padding: 14px 16px; color: #2980B9; font-weight: 600;">Circuito 2 (AC)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
+                                <td style="padding: 14px 16px; font-weight: 500; color: #EEF2FF;">Capacitancia Equivalente (Ceq)</td>
+                                <td style="text-align: center; padding: 14px 16px;">11.30 uF</td>
+                                <td style="text-align: center; padding: 14px 16px;">3.16 uF</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
+                                <td style="padding: 14px 16px; font-weight: 500; color: #EEF2FF;">Voltaje de la Fuente</td>
+                                <td style="text-align: center; padding: 14px 16px;">12 V DC</td>
+                                <td style="text-align: center; padding: 14px 16px;">10 V @ 60 Hz AC</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
+                                <td style="padding: 14px 16px; font-weight: 500; color: #EEF2FF;">Carga Total (Q)</td>
+                                <td style="text-align: center; padding: 14px 16px; font-weight: 700; color: #F1C40F;">135.6 uC</td>
+                                <td style="text-align: center; padding: 14px 16px; color: var(--color-text-muted);">—</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
+                                <td style="padding: 14px 16px; font-weight: 500; color: #EEF2FF;">Energía Almacenada (E)</td>
+                                <td style="text-align: center; padding: 14px 16px; font-weight: 700; color: #F1C40F;">813.6 uJ</td>
+                                <td style="text-align: center; padding: 14px 16px; color: var(--color-text-muted);">—</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
+                                <td style="padding: 14px 16px; font-weight: 500; color: #EEF2FF;">Reactancia Capacitiva (Xc)</td>
+                                <td style="text-align: center; padding: 14px 16px; color: var(--color-text-muted);">—</td>
+                                <td style="text-align: center; padding: 14px 16px; font-weight: 700; color: #F1C40F;">840.3 Ω</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
+                                <td style="padding: 14px 16px; font-weight: 500; color: #EEF2FF;">Corriente Total (I)</td>
+                                <td style="text-align: center; padding: 14px 16px; color: var(--color-text-muted);">—</td>
+                                <td style="text-align: center; padding: 14px 16px; font-weight: 700; color: #F1C40F;">11.9 mA</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Botones de navegación -->
+                <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 24px;">
+                    <a href="../index.html" class="btn btn-outline" style="display: inline-flex; align-items: center; gap: 8px;">
+                        ⬅ Volver al Inicio
+                    </a>
+                    <a href="tema-11.html" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
+                        Siguiente Tema ➡
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONFIGURACIÓN DE PARTÍCULAS (Tema 10 - Amarillo brillante) ===== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof particlesJS !== 'undefined') {
+                particlesJS("particles-js", {
+                    "particles": {
+                        "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+                        "color": { "value": "#F1C40F" },
+                        "shape": { "type": "circle" },
+                        "opacity": { "value": 0.5, "random": false },
+                        "size": { "value": 3, "random": true },
+                        "line_linked": {
+                            "enable": true,
+                            "distance": 150,
+                            "color": "#F1C40F",
+                            "opacity": 0.4,
+                            "width": 1
+                        },
+                        "move": {
+                            "enable": true,
+                            "speed": 2,
+                            "direction": "none",
+                            "random": false,
+                            "straight": false,
+                            "out_mode": "out",
+                            "bounce": false
+                        }
+                    },
+                    "interactivity": {
+                        "detect_on": "canvas",
+                        "events": {
+                            "onhover": { "enable": true, "mode": "grab" },
+                            "onclick": { "enable": true, "mode": "push" }
+                        },
+                        "modes": {
+                            "grab": { "distance": 140, "line_linked": { "opacity": 1 } },
+                            "push": { "particles_nb": 4 }
+                        }
+                    },
+                    "retina_detect": true
+                });
+            } else {
+                console.warn("La librería particles.js no se cargó correctamente.");
+            }
+        });
+    </script>
+
+    <!-- ===== JS Principal ===== -->
+    <script src="../js/main.js"></script>
+
+</body>
+</html>
